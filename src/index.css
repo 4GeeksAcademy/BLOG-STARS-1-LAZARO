@@ -1,0 +1,67 @@
+.body-people {
+    padding: 15px;
+    min-height: 80dvh;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.body-planets{
+    padding: 15px;
+    min-height: 80dvh;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card-descriplanets-container{
+     padding: 20px;
+    align-items: center;
+    min-height: 80dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-block-end: 10px solid #cccc;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.card-biovehiculos-container{
+     padding: 20px;
+    align-items: center;
+    min-height: 80dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-block-end: 10px solid #cccc;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+
+.card-descripeople-container{
+    padding: 20px;
+    align-items: center;
+    min-height: 80dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-block-end: 10px solid #cccc;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+
+.body-vehiculos{
+    padding: 15px;
+    min-height: 80dvh;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}

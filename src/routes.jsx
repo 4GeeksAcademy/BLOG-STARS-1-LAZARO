@@ -9,6 +9,13 @@ import { Layout } from "./pages/Layout";
 import { Home } from "./pages/Home";
 import { Single } from "./pages/Single";
 import { Demo } from "./pages/Demo";
+import { People } from "./pages/People";
+import { Planets } from "./pages/Planets";
+import { InfoPlanets} from "./pages/InfoPlanets"
+import { Vehiculoss } from "./pages/Vehiculoss";
+import { InfoVehiculos } from "./pages/infoVehiculos";
+import { InfoPeople } from "./pages/infoPeople";
+
 
 export const router = createBrowserRouter(
     createRoutesFromElements(
@@ -25,6 +32,17 @@ export const router = createBrowserRouter(
         <Route path= "/" element={<Home />} />
         <Route path="/single/:theId" element={ <Single />} />  {/* Dynamic route for single items */}
         <Route path="/demo" element={<Demo />} />
+        <Route path="/people" element={<People />} />
+        <Route path="/planets" element={<Planets />} />
+        <Route path="/planets/:uid" element={<InfoPlanets />} />
+        <Route path="/vehiculoss" element={<Vehiculoss />} />
+        <Route path="/vehiculoss/:uid" element={<InfoVehiculos />} />
+        <Route path="/people/:uid" element={<InfoPeople />} />
+
+        
+        
+
+
       </Route>
     )
 );
