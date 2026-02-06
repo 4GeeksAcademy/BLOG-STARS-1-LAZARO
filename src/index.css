@@ -65,3 +65,58 @@
     gap: 20px;
     flex-wrap: wrap;
 }
+
+
+body {
+    background-color: #000;
+    background-image: url('https://www.transparenttextures.com/patterns/stardust.png');
+    color: white;
+}
+
+
+/* Navbar con estilo oscuro y bordes amarillos */
+.navbar-custom {
+    background-color: #000 !important;
+    border-bottom: 2px solid #ffe81f; /* Amarillo Star Wars */
+    padding: 10px 0;
+}
+
+/* El texto del logo si no usas imagen */
+.sw-logo-text {
+    font-family: 'News Cycle', sans-serif; /* O una fuente Star Wars */
+    color: #ffe81f;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Personalización del botón de Favoritos */
+.btn-favorites {
+    background-color: #1a1a1a;
+    border: 1px solid #ffe81f;
+    color: #ffe81f;
+    transition: 0.3s;
+}
+
+.btn-favorites:hover {
+    background-color: #ffe81f;
+    color: #000;
+}
+
+.card {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #ffe81f;
+    box-shadow: 0 0 15px rgba(255, 232, 31, 0.3);
+}
+
+.card-title {
+    color: #ffe81f; /* Amarillo Star Wars */
+    font-family: 'News Cycle', sans-serif;
+    text-transform: uppercase;
+    font-weight: bold;
+}

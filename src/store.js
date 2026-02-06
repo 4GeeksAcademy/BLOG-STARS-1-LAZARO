@@ -1,32 +1,39 @@
-export const initialStore=()=>{
-  return{
+// 1. Estado Inicial
+export const initialStore = () => {
+  return {
     message: null,
+    favorites: {}, 
     todos: [
-      {
-        id: 1,
-        title: "Make the bed",
-        background: null,
-      },
-      {
-        id: 2,
-        title: "Do my homework",
-        background: null,
-      }
+      { id: 1, title: "Make the bed", background: null },
+      { id: 2, title: "Do my homework", background: null }
     ]
-  }
-}
+  };
+};
 
-export default function storeReducer(store, action = {}) {
-  switch(action.type){
-    case 'add_task':
+// 2. El Reducer
+export default function storeReducer(state, action) {
+  switch (action.type) {
+    case 'add_favorite':
+      return {
+        ...state,
+        favorites: {
+          ...state.favorites,
+          [action.payload.id]: action.payload.name
+        }
+      };
 
-      const { id,  color } = action.payload
+    case 'remove_favorite': {
+      // Usamos llaves {} para crear un bloque de alcance local y evitar conflictos
+      const newFavorites = { ...state.favorites };
+      delete newFavorites[action.payload];
 
       return {
-        ...store,
-        todos: store.todos.map((todo) => (todo.id === id ? { ...todo, background: color } : todo))
+        ...state,
+        favorites: newFavorites
       };
+    }
+
     default:
-      throw Error('Unknown action.');
-  }    
+      return state;
+  }
 }

@@ -7,33 +7,38 @@ export const Home = () => {
 	const { store, dispatch } = useGlobalReducer()
 
 	return (
-		<div className="text-center mt-5">
-			<div className="d-flex justify-content-around align-items-center gap-4">
+		<div className="container mt-5">
+			<h1 className="text-center mb-5 text-warning" style={{ fontFamily: 'Star Jedi, sans-serif' }}>
+				EXPLORE THE GALAXY
+			</h1>
 
-				<div className="d-flex justify-content-between align-items-center">
-					<Link to="/vehiculoss">
-						<button className="btn btn-outline-warning">
-							<i className="bi bi-caret-right-fill"></i> Vehículos
-						</button>
+			<div className="row g-4">
+				{/* Vehículos */}
+				<div className="col-md-4">
+					<Link to="/vehiculoss" className="text-decoration-none">
+						<div className="category-card v-card d-flex align-items-center justify-content-center">
+							<h3 className="text-white">VEHICULOS</h3>
+						</div>
 					</Link>
 				</div>
 
-				<div className="d-flex justify-content-between align-items-center">
-					<Link to="/planets">
-						<button className="btn btn-outline-warning">
-							<i className="bi bi-caret-right-fill"></i> Planetas
-						</button>
+				{/* Planetas */}
+				<div className="col-md-4">
+					<Link to="/planets" className="text-decoration-none">
+						<div className="category-card p-card d-flex align-items-center justify-content-center">
+							<h3 className="text-white">PLANETAS</h3>
+						</div>
 					</Link>
 				</div>
 
-				<div className="d-flex justify-content-between align-items-center">
-					<Link to="/people">
-						<button className="btn btn-outline-warning">
-							<i className="bi bi-caret-right-fill"></i> Personajes
-						</button>
+				{/* Personajes */}
+				<div className="col-md-4">
+					<Link to="/people" className="text-decoration-none">
+						<div className="category-card h-card d-flex align-items-center justify-content-center">
+							<h3 className="text-white">PERSONAJES</h3>
+						</div>
 					</Link>
 				</div>
-
 			</div>
 		</div>
 	);
